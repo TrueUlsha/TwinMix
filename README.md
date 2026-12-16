@@ -30,3 +30,7 @@ No tools to install: it uses the C# compiler that comes with Windows.
 ```powershell
 powershell -ExecutionPolicy Bypass -File build.ps1
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
